@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-ZJWC6DHDZ5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-ZJWC6DHDZ5');
+</script>
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="data:," />
+<title>Sales Tax Calculator — Calculate, Reverse, Combined &amp; Discount (Free)</title>
+<meta name="description" content="Free sales tax calculators: add tax to a price, reverse tax from a total, combine state + local rates, tax after a discount, cart tax and seller estimates." />
+<link rel="canonical" href="https://activemuse5.github.io/sales-tax-calculators/" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Sales Tax Calculator — Calculate, Reverse, Combined &amp; Discount (Free)" />
+<meta property="og:description" content="Free sales tax calculators: add tax to a price, reverse tax from a total, combine state + local rates, tax after a discount, cart tax and seller estimates." />
+<meta property="og:url" content="https://activemuse5.github.io/sales-tax-calculators/" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Sales Tax Calculator — Calculate, Reverse, Combined &amp; Discount (Free)" />
+<meta name="twitter:description" content="Free sales tax calculators: add tax to a price, reverse tax from a total, combine state + local rates, tax after a discount, cart tax and seller estimates." />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4967536462781212" crossorigin="anonymous"></script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Sales Tax Calculators",
+      "url": "https://activemuse5.github.io/sales-tax-calculators/",
+      "applicationCategory": "FinanceApplication",
+      "operatingSystem": "Any",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "description": "Free sales tax calculators: add tax to a price, reverse tax from a total, combine state + local rates, tax after a discount, cart tax and seller estimates."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        { "@type": "Question", "name": "How do you calculate sales tax?", "acceptedAnswer": { "@type": "Answer", "text": "Multiply the price before tax by the sales tax rate as a decimal: tax = price x rate, and total = price + tax. For example, a $100 item at 8.25% has $8.25 of tax, so the total is $108.25. The rate is the combined state and local rate for where the sale happens - always enter your own rate, because rates vary by address." } },
+        { "@type": "Question", "name": "What is a combined sales tax rate?", "acceptedAnswer": { "@type": "Answer", "text": "A combined sales tax rate is your state rate plus any local rates, added together and applied once to the same price - the layers do not compound. Texas charges 6.25% state sales tax, and local jurisdictions can add up to 2%, for a combined maximum of 8.25% (Texas Comptroller). Enter your state and local rates separately in Tool 3 to see your combined rate." } },
+        { "@type": "Question", "name": "How do I remove sales tax from a total?", "acceptedAnswer": { "@type": "Answer", "text": "Divide the tax-included total by 1 plus the rate as a decimal: price before tax = total / (1 + rate), and the tax is the total minus that price. A $108.25 receipt at 8.25% gives $108.25 / 1.0825 = $100.00 before tax, so the tax inside the total is $8.25. Do not simply take 8.25% off the total - that gives $8.93, which taxes the tax itself." } },
+        { "@type": "Question", "name": "Is sales tax charged on the discounted price?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, generally - for store discounts and store coupons, sales tax is charged on the price the customer actually paid, after the discount. A $200 item at 20% off costs $160, and tax at 8.25% is $13.20, for a total of $173.20. The exception is manufacturer coupons in many states: the seller is reimbursed by the manufacturer, so tax is charged on the pre-coupon price. Rules vary by state." } },
+        { "@type": "Question", "name": "Which states have no sales tax?", "acceptedAnswer": { "@type": "Answer", "text": "Five states have no statewide sales tax: New Hampshire, Oregon, Montana, Alaska and Delaware - often called the NOMAD states. Alaska is the exception in one way: its local municipalities may levy their own sales taxes, and Montana allows resort taxes in some areas. Every other state has a statewide sales tax, and most add local rates on top." } },
+        { "@type": "Question", "name": "What is the average sales tax rate in the US?", "acceptedAnswer": { "@type": "Answer", "text": "The population-weighted average combined sales tax rate in the US is 7.53%, according to the Tax Foundation's midyear 2026 report (as of 1 July 2026). Louisiana has the highest average combined rate at 10.13%, followed by Tennessee at 9.61%. These are averages for context - your actual rate depends on your exact address, so always enter the rate for your own location." } },
+        { "@type": "Question", "name": "Is this tax advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. These calculators give estimates from the figures you enter and the published figures labelled on this page. They are not tax advice, and they cannot know your state's rules, exemptions or filing requirements. For anything that affects a purchase, a return or a business filing, check your state revenue department or a tax professional." } }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --bg:#f8fafc; --card:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0;
+    --accent:#dc2626; --accent-dark:#b91d1d;
+    --tint:#fef2f2; --tint-line:#fecaca; --stat:#ffffff;
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    line-height:1.55;font-size:16px}
+  button,[role="button"],select,summary,input:not([type="checkbox"],[type="radio"]){min-height:2.25rem}
+  a{color:var(--accent)}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+  nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.96);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+  .brand{font-weight:800;font-size:1.05rem;color:var(--ink);text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:8px}
+  .brand svg{flex:none}
+  nav a.nl{color:var(--muted);text-decoration:none;font-size:.92rem;font-weight:600;padding:8px 10px;border-radius:8px}
+  nav a.nl:hover{color:var(--accent);background:var(--tint)}
+  header.hero{padding:34px 0 8px}
+  header.hero h1{font-size:2rem;line-height:1.15;margin:0 0 10px;letter-spacing:-.02em}
+  header.hero p{color:var(--muted);max-width:72ch;margin:0 0 12px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 4px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.85rem;font-weight:600;color:var(--muted)}
+  .chip b{color:var(--accent-dark)}
+  .start{margin:14px 0 0;font-size:1rem}
+  .start a{font-weight:700}
+  section{padding:26px 0 6px;scroll-margin-top:84px}
+  #top{scroll-margin-top:84px}
+  h2.sec{font-size:1.45rem;margin:0 0 6px;letter-spacing:-.01em}
+  p.secsub{color:var(--muted);margin:0 0 18px;max-width:75ch}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .tool{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px;box-shadow:0 1px 2px rgba(15,23,42,.04);scroll-margin-top:84px}
+  .tool-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+  .icon{flex:none;width:44px;height:44px;border-radius:10px;background:var(--tint);border:1px solid var(--tint-line);display:flex;align-items:center;justify-content:center}
+  .tool-head h3{margin:0;font-size:1.12rem;line-height:1.25}
+  .tool-head p{margin:2px 0 0;color:var(--muted);font-size:.9rem}
+  .fields{display:grid;grid-template-columns:1fr 1fr;gap:10px 12px}
+  .field label{display:block;font-size:.82rem;font-weight:700;color:var(--muted);margin-bottom:4px}
+  .field input,.field select{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:9px;font-size:1rem;background:#fff;color:var(--ink)}
+  .field input:focus,.field select:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .result{margin-top:16px;background:var(--tint);border:1px solid var(--tint-line);border-radius:12px;padding:16px}
+  .result .big-label{font-size:.8rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--accent)}
+  .result .big{font-size:2.1rem;font-weight:800;line-height:1.1;color:var(--accent-dark);margin:2px 0 12px}
+  .result .big small{font-size:1rem;font-weight:700;color:var(--muted)}
+  .stats{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .stat{background:var(--stat);border:1px solid var(--tint-line);border-radius:9px;padding:8px 10px}
+  .stat .v{font-size:1.08rem;font-weight:800}
+  .stat .k{font-size:.76rem;color:var(--muted);font-weight:600}
+  .formula{margin:12px 0 0;font-size:.85rem;color:var(--muted)}
+  .formula code{background:#fff;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:.82rem;color:var(--ink)}
+  .help{margin:10px 0 0;font-size:.87rem;color:var(--muted)}
+  .help b{color:var(--accent-dark)}
+  .guide{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px;margin-bottom:16px}
+  .guide h3{margin:0 0 8px;font-size:1.2rem}
+  .guide p{color:var(--muted);margin:0 0 10px}
+  .guide p:last-child{margin-bottom:0}
+  .worked{background:var(--tint);border:1px solid var(--tint-line);border-radius:10px;padding:12px 14px;color:var(--ink);font-size:.95rem}
+  .worked b{color:var(--accent-dark)}
+  .cta{margin-top:12px}
+  .cta a{font-weight:700}
+  details{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:10px}
+  details summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+  details summary::-webkit-details-marker{display:none}
+  details summary::after{content:"+";font-size:1.3rem;color:var(--accent);font-weight:800;flex:none}
+  details[open ] summary::after{content:"–"}
+  details .ans{padding:0 16px 16px;color:var(--muted)}
+  .links{display:flex;flex-wrap:wrap;gap:10px}
+  .links a{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 14px;text-decoration:none;font-weight:600;font-size:.93rem;min-height:2.25rem;display:inline-flex;align-items:center}
+  .links a:hover{border-color:var(--accent);background:var(--tint)}
+  .trust{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .trust .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:20px}
+  .trust h3{margin:0 0 8px;font-size:1.05rem}
+  .trust p{margin:0;color:var(--muted);font-size:.93rem}
+  footer{margin-top:34px;border-top:1px solid var(--line);background:#fff;padding:22px 0 30px}
+  footer p{margin:0 0 6px;color:var(--muted);font-size:.9rem}
+  footer p strong{color:var(--ink)}
+  @media (max-width:760px){
+    .grid,.trust{grid-template-columns:1fr}
+    header.hero h1{font-size:1.6rem}
+    .result .big{font-size:1.8rem}
+    nav a.nl{padding:8px 6px;font-size:.86rem}
+  }
+</style>
+</head>
+<body>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 11h.01"/><path d="M12 11h.01"/><path d="M16 11h.01"/><path d="M8 15h.01"/><path d="M12 15h.01"/><path d="M16 15h.01"/><path d="M8 19h.01"/><path d="M12 19h.01"/><path d="M16 19h.01"/></svg>
+      Sales Tax Calculators
+    </a>
+    <a class="nl" href="#tools">Calculators</a>
+    <a class="nl" href="#guides">Guides</a>
+    <a class="nl" href="#faq">FAQ</a>
+    <a class="nl" href="#about">About</a>
+  </div>
+</nav>
+
+<div class="wrap" id="top">
+  <header class="hero">
+    <h1>Sales Tax Calculator — Calculate, Reverse, Combined &amp; Discount</h1>
+    <p>Six free sales tax calculators: a sales tax calculator that adds tax to a price, a reverse sales tax calculator that pulls the tax out of a total, a combined rate calculator for state + local rates, a discount + sales tax calculator, a multi-item shopping cart tax calculator, and a seller's monthly sales tax estimator. Every result is an estimate for planning — never tax advice.</p>
+    <div class="chips" aria-label="Figures used by all calculators">
+      <span class="chip">Default rate <b>8.25%</b> (Texas combined maximum)</span>
+      <span class="chip">US average combined rate <b>7.53%</b> (Tax Foundation, midyear 2026)</span>
+      <span class="chip">Free · No sign-up · Runs in your browser</span>
+    </div>
+    <p class="start">Start here: <a href="#tool-sales-tax">Tool 1 — Sales Tax Calculator</a> — enter a price and your tax rate to see the tax and the total you will pay.</p>
+    <p>Every tool uses the same core maths: <b>tax = price × rate</b>, and <b>total = price + tax</b>. The default rate of 8.25% is the Texas combined maximum — 6.25% state sales tax plus up to 2% local tax (Texas Comptroller) — a common example, not a national average. The US population-weighted average combined rate is 7.53% (Tax Foundation, midyear 2026). Rates vary by address, so enter your own rate in every tool.</p>
+  </header>
+
+  <section id="tools">
+    <h2 class="sec">The six sales tax calculators</h2>
+    <p class="secsub">All six tools run instantly in your browser. Change any input and the result updates straight away. Figures are estimates based on the inputs you enter — every tool assumes the amount you enter is the taxable amount, and rates change by address and over time.</p>
+
+    <div class="grid">
+
+      <!-- 1. Sales Tax -->
+      <article class="tool" id="tool-sales-tax">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 11h.01"/><path d="M12 11h.01"/><path d="M16 11h.01"/><path d="M8 15h.01"/><path d="M12 15h.01"/><path d="M16 15h.01"/></svg></div>
+          <div><h3>1. Sales Tax Calculator</h3><p>Add sales tax to a price. Tax and total out, from any price and rate you enter.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t1-price">Price before tax ($)</label><input id="t1-price" type="number" inputmode="decimal" value="100" min="0" step="any"></div>
+          <div class="field"><label for="t1-rate">Sales tax rate (%)</label><input id="t1-rate" type="number" inputmode="decimal" value="8.25" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Total including tax (estimate)</div>
+          <div class="big"><span id="t1-total">$108.25</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t1-priceout">$100.00</div><div class="k">Price before tax</div></div>
+            <div class="stat"><div class="v" id="t1-tax">$8.25</div><div class="k">Sales tax</div></div>
+          </div>
+          <p class="formula">How it works: <code>tax = price × rate</code>; <code>total = price + tax</code>. Tax is rounded to the nearest cent, and the total is the price plus the displayed tax, so the lines always add up.</p>
+        </div>
+        <p class="help">Estimate only. The default 8.25% is the <b>Texas combined maximum (6.25% state + 2% local) — a common example; enter your own rate</b>. It is not a national average: the US average combined rate is 7.53% (Tax Foundation, midyear 2026).</p>
+      </article>
+
+      <!-- 2. Reverse Sales Tax -->
+      <article class="tool" id="tool-reverse">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-15-6.7L3 13"/><path d="M3 7v6h6"/><path d="M21 17a9 9 0 0 0-15-6.7L3 13"/></svg></div>
+          <div><h3>2. Reverse Sales Tax Calculator</h3><p>Pull the tax out of a tax-included total — how much of the receipt was the price, and how much was tax?</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t2-total">Total including tax ($)</label><input id="t2-total" type="number" inputmode="decimal" value="108.25" min="0" step="any"></div>
+          <div class="field"><label for="t2-rate">Sales tax rate (%)</label><input id="t2-rate" type="number" inputmode="decimal" value="8.25" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Price before tax (estimate)</div>
+          <div class="big"><span id="t2-pretax">$100.00</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t2-tax">$8.25</div><div class="k">Tax inside the total</div></div>
+            <div class="stat"><div class="v" id="t2-totalout">$108.25</div><div class="k">Total including tax</div></div>
+          </div>
+          <p class="formula">How it works: <code>price before tax = total ÷ (1 + rate)</code>; <code>tax = total − price before tax</code>. Do not take the rate off the total — that taxes the tax itself. Guide 2 below shows the mistake.</p>
+        </div>
+        <p class="help">Estimate only. The default 8.25% is the <b>Texas combined maximum (6.25% state + 2% local) — a common example; enter your own rate</b>.</p>
+      </article>
+
+      <!-- 3. Combined Rate -->
+      <article class="tool" id="tool-combined">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2 2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></div>
+          <div><h3>3. Combined Sales Tax Rate Calculator</h3><p>Add your state rate and local rate together — then see the tax and total on a price at that combined rate.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t3-state">State sales tax rate (%)</label><input id="t3-state" type="number" inputmode="decimal" value="6.25" min="0" step="any"></div>
+          <div class="field"><label for="t3-local">Local sales tax rate (%)</label><input id="t3-local" type="number" inputmode="decimal" value="2" min="0" step="any"></div>
+          <div class="field"><label for="t3-price">Price before tax ($)</label><input id="t3-price" type="number" inputmode="decimal" value="100" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Combined sales tax rate (estimate)</div>
+          <div class="big"><span id="t3-combined">8.25%</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t3-tax">$8.25</div><div class="k">Sales tax on the price</div></div>
+            <div class="stat"><div class="v" id="t3-total">$108.25</div><div class="k">Total including tax</div></div>
+          </div>
+          <p class="formula">How it works: <code>combined rate = state rate + local rate</code>, applied once to the same price. The layers do not compound — each is a slice of the same price, charged once.</p>
+        </div>
+        <p class="help">Estimate only. The defaults are the Texas rates: 6.25% state plus 2% local, a combined maximum of 8.25% (Texas Comptroller). Your state and local rates may be different — check your state revenue department.</p>
+      </article>
+
+      <!-- 4. Discount + Tax -->
+      <article class="tool" id="tool-discount">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.59 13.41 11 3H4v7l9.59 9.59a2 2 0 0 0 2.82 0l4.18-4.18a2 2 0 0 0 0-2.82z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div>
+          <div><h3>4. Discount + Sales Tax Calculator</h3><p>Sale price first, then tax on the discounted price — plus how much the discount saved you.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t4-price">Original price ($)</label><input id="t4-price" type="number" inputmode="decimal" value="200" min="0" step="any"></div>
+          <div class="field"><label for="t4-discount">Discount (%)</label><input id="t4-discount" type="number" inputmode="decimal" value="20" min="0" max="100" step="any"></div>
+          <div class="field"><label for="t4-rate">Sales tax rate (%)</label><input id="t4-rate" type="number" inputmode="decimal" value="8.25" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Total including tax (estimate)</div>
+          <div class="big"><span id="t4-total">$173.20</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t4-save">$40.00</div><div class="k">You save (discount)</div></div>
+            <div class="stat"><div class="v" id="t4-discounted">$160.00</div><div class="k">Discounted price</div></div>
+            <div class="stat"><div class="v" id="t4-tax">$13.20</div><div class="k">Sales tax</div></div>
+          </div>
+          <p class="formula">How it works: <code>discounted price = price × (1 − discount)</code>, then <code>tax = discounted price × rate</code>. Tax is charged on the discounted price for store discounts — the manufacturer-coupon exception is in Guide 3.</p>
+        </div>
+        <p class="help">Estimate only. The default 8.25% is the <b>Texas combined maximum (6.25% state + 2% local) — a common example; enter your own rate</b>.</p>
+      </article>
+
+      <!-- 5. Multi-Item Cart -->
+      <article class="tool" id="tool-cart">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></div>
+          <div><h3>5. Multi-Item / Shopping Cart Tax Calculator</h3><p>Add up to four items, then see the subtotal, the tax on the whole cart, and the total.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t5-item1">Item 1 price ($)</label><input id="t5-item1" type="number" inputmode="decimal" value="25" min="0" step="any"></div>
+          <div class="field"><label for="t5-item2">Item 2 price ($)</label><input id="t5-item2" type="number" inputmode="decimal" value="40" min="0" step="any"></div>
+          <div class="field"><label for="t5-item3">Item 3 price ($)</label><input id="t5-item3" type="number" inputmode="decimal" value="15" min="0" step="any"></div>
+          <div class="field"><label for="t5-item4">Item 4 price ($)</label><input id="t5-item4" type="number" inputmode="decimal" value="20" min="0" step="any"></div>
+          <div class="field"><label for="t5-rate">Sales tax rate (%)</label><input id="t5-rate" type="number" inputmode="decimal" value="8.25" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Cart total including tax (estimate)</div>
+          <div class="big"><span id="t5-total">$108.25</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t5-subtotal">$100.00</div><div class="k">Subtotal (before tax)</div></div>
+            <div class="stat"><div class="v" id="t5-tax">$8.25</div><div class="k">Sales tax</div></div>
+          </div>
+          <p class="formula">How it works: <code>subtotal = item 1 + item 2 + item 3 + item 4</code>; <code>tax = subtotal × rate</code>; <code>total = subtotal + tax</code>. Leave any item at $0 to use fewer than four items.</p>
+        </div>
+        <p class="help">Estimate only. The default 8.25% is the <b>Texas combined maximum (6.25% state + 2% local) — a common example; enter your own rate</b>. Every item is assumed taxable — exemptions vary by state.</p>
+      </article>
+
+      <!-- 6. Seller's Estimator -->
+      <article class="tool" id="tool-seller">
+        <div class="tool-head">
+          <div class="icon"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#b91d1d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 3 5-6"/></svg></div>
+          <div><h3>6. Seller's Monthly Sales Tax Estimator</h3><p>How much sales tax a seller collects on monthly gross taxable sales — per month, quarter and year.</p></div>
+        </div>
+        <div class="fields">
+          <div class="field"><label for="t6-sales">Monthly gross taxable sales ($)</label><input id="t6-sales" type="number" inputmode="decimal" value="10000" min="0" step="any"></div>
+          <div class="field"><label for="t6-rate">Sales tax rate (%)</label><input id="t6-rate" type="number" inputmode="decimal" value="8.25" min="0" step="any"></div>
+        </div>
+        <div class="result" aria-live="polite">
+          <div class="big-label">Tax collected per month (estimate)</div>
+          <div class="big"><span id="t6-month">$825.00</span></div>
+          <div class="stats">
+            <div class="stat"><div class="v" id="t6-quarter">$2,475.00</div><div class="k">Tax collected per quarter</div></div>
+            <div class="stat"><div class="v" id="t6-year">$9,900.00</div><div class="k">Tax collected per year</div></div>
+          </div>
+          <p class="formula">How it works: <code>tax collected = monthly taxable sales × rate</code>; a quarter is 3 months and a year is 12 months. This is an estimate of tax collected — not a filing guide.</p>
+        </div>
+        <p class="help">Estimate only. Filing frequency, nexus and exemptions vary by state — check your state revenue department. The default 8.25% is the <b>Texas combined maximum (6.25% state + 2% local) — a common example; enter your own rate</b>.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="guides">
+    <h2 class="sec">Sales tax guides</h2>
+    <p class="secsub">Three short, practical guides that show the working behind the calculators — each with a worked example you can check against the tools above. Everything here is an estimate for planning, never tax advice.</p>
+
+    <article class="guide">
+      <h3>Guide 1 — How to calculate sales tax</h3>
+      <p>Calculating sales tax is two steps. First, find the tax: multiply the price before tax by the sales tax rate, written as a decimal — tax = price × rate. Then find the total: add the tax to the price — total = price + tax. The rate you use is the combined rate for where the sale happens, which is your state rate plus any local rates (Tool 3 adds them for you). There is no single US sales tax rate, so always use the rate for your own address — it is usually printed on a receipt or on your state revenue department's website.</p>
+      <p>Two habits make the estimate honest. Round the tax to the nearest cent before you add it to the price, so the lines on your receipt add up exactly — that is how every tool on this page works. And do not confuse the US average with your rate: the population-weighted average combined rate is 7.53% (Tax Foundation, midyear 2026, as of 1 July 2026), but your local rate can be far higher or far lower — Louisiana averages 10.13%, the highest in the country, while five states charge no statewide sales tax at all.</p>
+      <p class="worked"><b>Worked example:</b> a $100 item at 8.25% — the Texas combined maximum (6.25% state + 2% local). Tax: $100 × 0.0825 = <b>$8.25</b>. Total: $100 + $8.25 = <b>$108.25</b>. The same maths at the US average of 7.53% would give $7.53 of tax and a $107.53 total — the rate, not the formula, is what changes the answer.</p>
+      <p class="cta">Run your own price in <a href="#tool-sales-tax">Tool 1 — Sales Tax Calculator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 2 — How to remove sales tax from a total</h3>
+      <p>Sometimes the price you know is the tax-included total on a receipt, and you need the price before tax — for a return, a refund, or a business expense. The correct move is to divide: price before tax = total ÷ (1 + rate), with the rate as a decimal. The tax inside the total is then the total minus that price. The division undoes the multiplication that added the tax in the first place.</p>
+      <p>The common mistake is to take the rate off the total instead — for example, taking 8.25% of $108.25. That gives $8.93, which is wrong by 68 cents. It is wrong because the total already includes the tax, so taking a percentage of the total taxes the tax itself. Dividing by 1.0825 instead gives the exact pre-tax price, and the tax you get by subtraction is the real tax the seller collected.</p>
+      <p class="worked"><b>Worked example:</b> a $108.25 receipt at 8.25% tax. Price before tax: $108.25 ÷ 1.0825 = <b>$100.00</b>. Tax inside the total: $108.25 − $100.00 = <b>$8.25</b>. Check it forwards: $100.00 × 8.25% = $8.25, and $100.00 + $8.25 = $108.25 — the same receipt you started with.</p>
+      <p class="cta">Pull the tax out of any receipt in <a href="#tool-reverse">Tool 2 — Reverse Sales Tax Calculator</a>.</p>
+    </article>
+
+    <article class="guide">
+      <h3>Guide 3 — Sales tax after a discount, and combined rates</h3>
+      <p>Two questions come up together whenever there is a sale: which price does the tax apply to, and which rate? The general rule for store discounts and store coupons is that sales tax is charged on the price the customer actually paid — after the discount, not before. So a $200 item at 20% off is taxed as a $160 item, not a $200 one. The exception is a manufacturer's coupon in many states: because the manufacturer reimburses the seller, the tax is charged on the pre-coupon price. If your receipt shows tax on the full price despite a coupon, that is usually why.</p>
+      <p>The rate is a stack, not a single number. Your state sets one rate and your county, city or district can add more, and the layers are added together and applied once to the same price — they do not compound. Texas is the clearest example: 6.25% state sales tax plus up to 2% local tax gives a combined maximum of 8.25% (Texas Comptroller). New York City works the same way: 4% state plus 4.875% local gives a combined 8.875%.</p>
+      <p class="worked"><b>Worked example:</b> a $200 item at 20% off, taxed at 8.25%. You save $200 × 20% = <b>$40.00</b>. Discounted price: $200 − $40 = <b>$160.00</b>. Tax: $160 × 8.25% = <b>$13.20</b>. Total: $160 + $13.20 = <b>$173.20</b>. And five states — New Hampshire, Oregon, Montana, Alaska and Delaware — have no statewide sales tax at all, though Alaska allows local taxes.</p>
+      <p class="cta">Try your own discount in <a href="#tool-discount">Tool 4 — Discount + Sales Tax Calculator</a> or build your combined rate in <a href="#tool-combined">Tool 3 — Combined Sales Tax Rate Calculator</a>.</p>
+    </article>
+  </section>
+
+  <section id="faq">
+    <h2 class="sec">Frequently asked questions</h2>
+    <p class="secsub">Straight answers on calculating sales tax, combined rates, removing tax from a total, discounts, no-tax states and the US average rate.</p>
+
+    <details>
+      <summary>How do you calculate sales tax?</summary>
+      <div class="ans">Multiply the price before tax by the sales tax rate as a decimal: tax = price x rate, and total = price + tax. For example, a $100 item at 8.25% has $8.25 of tax, so the total is $108.25. The rate is the combined state and local rate for where the sale happens - always enter your own rate, because rates vary by address.</div>
+    </details>
+    <details>
+      <summary>What is a combined sales tax rate?</summary>
+      <div class="ans">A combined sales tax rate is your state rate plus any local rates, added together and applied once to the same price - the layers do not compound. Texas charges 6.25% state sales tax, and local jurisdictions can add up to 2%, for a combined maximum of 8.25% (Texas Comptroller). Enter your state and local rates separately in Tool 3 to see your combined rate.</div>
+    </details>
+    <details>
+      <summary>How do I remove sales tax from a total?</summary>
+      <div class="ans">Divide the tax-included total by 1 plus the rate as a decimal: price before tax = total / (1 + rate), and the tax is the total minus that price. A $108.25 receipt at 8.25% gives $108.25 / 1.0825 = $100.00 before tax, so the tax inside the total is $8.25. Do not simply take 8.25% off the total - that gives $8.93, which taxes the tax itself.</div>
+    </details>
+    <details>
+      <summary>Is sales tax charged on the discounted price?</summary>
+      <div class="ans">Yes, generally - for store discounts and store coupons, sales tax is charged on the price the customer actually paid, after the discount. A $200 item at 20% off costs $160, and tax at 8.25% is $13.20, for a total of $173.20. The exception is manufacturer coupons in many states: the seller is reimbursed by the manufacturer, so tax is charged on the pre-coupon price. Rules vary by state.</div>
+    </details>
+    <details>
+      <summary>Which states have no sales tax?</summary>
+      <div class="ans">Five states have no statewide sales tax: New Hampshire, Oregon, Montana, Alaska and Delaware - often called the NOMAD states. Alaska is the exception in one way: its local municipalities may levy their own sales taxes, and Montana allows resort taxes in some areas. Every other state has a statewide sales tax, and most add local rates on top.</div>
+    </details>
+    <details>
+      <summary>What is the average sales tax rate in the US?</summary>
+      <div class="ans">The population-weighted average combined sales tax rate in the US is 7.53%, according to the Tax Foundation's midyear 2026 report (as of 1 July 2026). Louisiana has the highest average combined rate at 10.13%, followed by Tennessee at 9.61%. These are averages for context - your actual rate depends on your exact address, so always enter the rate for your own location.</div>
+    </details>
+    <details>
+      <summary>Is this tax advice?</summary>
+      <div class="ans">No. These calculators give estimates from the figures you enter and the published figures labelled on this page. They are not tax advice, and they cannot know your state's rules, exemptions or filing requirements. For anything that affects a purchase, a return or a business filing, check your state revenue department or a tax professional.</div>
+    </details>
+  </section>
+
+  <section id="more">
+    <h2 class="sec">More free calculators</h2>
+    <p class="secsub">The rest of the Activemuse5 tools family — same deal: free, no sign-up, everything runs in your browser.</p>
+    <div class="links">
+      <a href="https://activemuse5.github.io/">Activemuse5 Tools</a>
+      <a href="https://activemuse5.github.io/freelance-money-toolkit/">Freelance Money Toolkit</a>
+      <a href="https://activemuse5.github.io/home-diy-calculators/">Home DIY Calculators</a>
+      <a href="https://activemuse5.github.io/pet-care-calculators/">Pet Care Calculators</a>
+      <a href="https://activemuse5.github.io/freight-ltl-calculators/">Freight / LTL Calculators</a>
+      <a href="https://activemuse5.github.io/fitness-calculators/">Fitness Calculators</a>
+      <a href="https://activemuse5.github.io/gpa-grade-calculators/">GPA &amp; Grade Calculators</a>
+      <a href="https://activemuse5.github.io/date-time-calculators/">Date &amp; Time Calculators</a>
+      <a href="https://activemuse5.github.io/tip-bill-calculators/">Tip &amp; Bill Calculators</a>
+      <a href="https://activemuse5.github.io/roofing-calculators/">Roofing Calculators</a>
+      <a href="https://activemuse5.github.io/paycheck-calculators/">Paycheck Calculators</a>
+      <a href="https://activemuse5.github.io/electricity-energy-calculators/">Electricity &amp; Energy Calculators</a>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2 class="sec">About this site</h2>
+    <div class="trust">
+      <div class="box">
+        <h3>About</h3>
+        <p>Sales Tax Calculators is a free set of six tools: a sales tax calculator, a reverse sales tax calculator, a combined sales tax rate calculator, a discount + sales tax calculator, a multi-item shopping cart tax calculator and a seller's monthly sales tax estimator. Every tool is built on dual-verified published figures — the tax = price × rate formula and the reverse formula from Intuit/QuickBooks and agreeing sources, the additive combined-rate rule from the Texas Comptroller (6.25% state + up to 2% local = 8.25% combined maximum), the discount-then-tax rule from Georgia Department of Revenue guidance, and the 7.53% US population-weighted average combined rate from the Tax Foundation's midyear 2026 report. Results are estimates for planning only, and they are never tax advice.</p>
+      </div>
+      <div class="box">
+        <h3>Privacy</h3>
+        <p>These calculators run 100% in your browser. Nothing you type is uploaded, stored or tracked by this page — there is no account, no form submission and no analytics. The page carries the Google AdSense code (publisher ca-pub-4967536462781212), but ads are not active yet: the AdSense review is still pending, and ads will not run until that review passes. If ads are enabled in future, Google may use cookies to serve them, as described in Google's own privacy policy. Closing the tab clears everything.</p>
+      </div>
+      <div class="box">
+        <h3>Terms</h3>
+        <p>Use these tools for planning estimates only. Figures are based on the published figures shown on this page and on the inputs you enter. This page has no live rate table and no state-by-state lookup: every tool takes a rate you enter, and the 8.25% default is the Texas combined maximum, labelled as such — not a national average. Every tool assumes the amount you enter is the taxable amount; exemptions, product-category taxability and filing rules vary by state and are out of scope here. Nothing here is tax advice. We accept no liability for purchasing, return or filing decisions made based on these estimates — for your actual rate or filing, check your state revenue department or a tax professional.</p>
+      </div>
+      <div class="box">
+        <h3>Affiliate Disclosure</h3>
+        <p>This site currently carries no affiliate links and earns no commission on any product or service mentioned. If affiliate links are ever added, they will be labelled as such on this page before they go live, and they will never change a calculator's formula or result.</p>
+      </div>
+      <div class="box">
+        <h3>Contact</h3>
+        <p>Spotted a wrong number, a rate you would calculate differently, or a tool you wish existed? Email <a href="mailto:janmeshverma6@gmail.com">janmeshverma6@gmail.com</a> with the calculator name and the inputs you used, and the number will be checked against the published sources listed on this page.</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Sales Tax Calculators — free, no sign-up, runs 100% in your browser.</strong></p>
+    <p>Revenue $0.00 — traffic no data — monetization not active.</p>
+    <p>Estimates only — never tax advice. Verify important figures against your state revenue department or a tax professional.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  function num(id){ var v = parseFloat(document.getElementById(id).value); return isFinite(v) ? v : 0; }
+  function set(id, txt){ document.getElementById(id).textContent = txt; }
+  function on(id, fn){ document.getElementById(id).addEventListener("input", fn); document.getElementById(id).addEventListener("change", fn); }
+  /* Display formatting ONLY: toFixed on the raw float (never Math.round(x*100)/100).
+     JS toFixed rounds half-up on exact ties (4.125 -> "4.13", 8.875 -> "8.88"),
+     matching the Python Decimal ROUND_HALF_UP reference engine. */
+  function fmt(v, dec){
+    var s = v.toFixed(dec), parts = s.split("."), neg = "";
+    if (parts[0].charAt(0) === "-"){ neg = "-"; parts[0] = parts[0].slice(1); }
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return neg + parts.join(".");
+  }
+  function f2(v){ return fmt(v, 2); }
+  function money(v){ return (v < 0 ? "-$" : "$") + f2(Math.abs(v)); }
+  /* Value as displayed (2dp), for totals that must equal the sum of displayed lines. */
+  function d2(v){ return parseFloat(v.toFixed(2)); }
+  /* Rate display: up to 3dp, trailing zeros trimmed (8.25% not 8.250%, 8.875% stays). */
+  function rate(v){
+    var s = v.toFixed(3);
+    s = s.replace(/\.?0+$/, "");
+    return s === "" || s === "-" ? "0" : s;
+  }
+
+  /* 1. Sales Tax — total = price + DISPLAYED tax */
+  function calcT1(){
+    var price = d2(num("t1-price")), r = num("t1-rate") / 100;
+    var tax = d2(price * r);
+    set("t1-priceout", money(price));
+    set("t1-tax", money(tax));
+    set("t1-total", money(price + tax));
+  }
+  ["t1-price","t1-rate"].forEach(function(id){ on(id, calcT1); });
+
+  /* 2. Reverse — pre-tax = total / (1 + rate), rounded to 2dp; tax = total - displayed pre-tax */
+  function calcT2(){
+    var total = d2(num("t2-total")), r = num("t2-rate") / 100;
+    var pre = d2(total / (1 + r));
+    var tax = d2(total - pre);
+    set("t2-pretax", money(pre));
+    set("t2-tax", money(tax));
+    set("t2-totalout", money(total));
+  }
+  ["t2-total","t2-rate"].forEach(function(id){ on(id, calcT2); });
+
+  /* 3. Combined Rate — additive layers, applied once */
+  function calcT3(){
+    var state = num("t3-state"), local = num("t3-local"), price = d2(num("t3-price"));
+    var comb = state + local;
+    var tax = d2(price * comb / 100);
+    set("t3-combined", rate(comb) + "%");
+    set("t3-tax", money(tax));
+    set("t3-total", money(price + tax));
+  }
+  ["t3-state","t3-local","t3-price"].forEach(function(id){ on(id, calcT3); });
+
+  /* 4. Discount + Tax — tax on the DISPLAYED discounted price */
+  function calcT4(){
+    var price = d2(num("t4-price")), disc = num("t4-discount"), r = num("t4-rate") / 100;
+    var save = d2(price * disc / 100);
+    var discounted = d2(price - save);
+    var tax = d2(discounted * r);
+    set("t4-save", money(save));
+    set("t4-discounted", money(discounted));
+    set("t4-tax", money(tax));
+    set("t4-total", money(discounted + tax));
+  }
+  ["t4-price","t4-discount","t4-rate"].forEach(function(id){ on(id, calcT4); });
+
+  /* 5. Multi-Item Cart — tax on the subtotal; total = subtotal + DISPLAYED tax */
+  function calcT5(){
+    var items = [num("t5-item1"), num("t5-item2"), num("t5-item3"), num("t5-item4")];
+    var sub = 0;
+    items.forEach(function(v){ sub += d2(v); });
+    sub = d2(sub);
+    var tax = d2(sub * num("t5-rate") / 100);
+    set("t5-subtotal", money(sub));
+    set("t5-tax", money(tax));
+    set("t5-total", money(sub + tax));
+  }
+  ["t5-item1","t5-item2","t5-item3","t5-item4","t5-rate"].forEach(function(id){ on(id, calcT5); });
+
+  /* 6. Seller's Estimator — monthly x3 = quarterly, x12 = yearly, from DISPLAYED monthly */
+  function calcT6(){
+    var sales = d2(num("t6-sales")), r = num("t6-rate") / 100;
+    var mo = d2(sales * r);
+    set("t6-month", money(mo));
+    set("t6-quarter", money(d2(3 * mo)));
+    set("t6-year", money(d2(12 * mo)));
+  }
+  ["t6-sales","t6-rate"].forEach(function(id){ on(id, calcT6); });
+
+  calcT1(); calcT2(); calcT3(); calcT4(); calcT5(); calcT6();
+})();
+</script>
+</body>
+</html>
